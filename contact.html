@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact Dominic at European Craftsman for a handyman or home improvement quote." />
+    <title>Contact | European Craftsman</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="European Craftsman home">
+          <span class="brand-mark">EC</span>
+          <span>European <strong>Craftsman</strong></span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <div class="nav-links" id="nav-links">
+          <a href="index.html#services">Services</a>
+          <a href="index.html#work">Our Work</a>
+          <a href="index.html#about">About</a>
+          <a class="nav-call" href="contact.html" aria-current="page">Contact Dominic</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="contact-hero">
+        <div class="container contact-hero-content">
+          <p class="eyebrow">Let’s talk about your project</p>
+          <h1>How can I<br /><em>help?</em></h1>
+          <p>Tell me a little about what you need. I’ll be in touch to discuss the next steps.</p>
+        </div>
+      </section>
+
+      <section class="contact-section section">
+        <div class="container contact-grid">
+          <div class="contact-details">
+            <p class="eyebrow">Get in touch</p>
+            <h2>Start with a note.</h2>
+            <p>Share the details of your repair or home improvement project and Dominic will follow up with you.</p>
+            <figure class="craftsman-photo">
+              <img src="images/C9B624BF-AE1C-44AB-A1AD-B5CA9F054F23.jpeg" alt="Dominic in his workshop" />
+              <figcaption>
+                <strong>Dominic Chirichella</strong>
+                <span>European Craftsman</span>
+              </figcaption>
+            </figure>
+            <div class="contact-method">
+              <span>Call</span>
+              <a href="tel:+17329958517">732-995-8517</a>
+            </div>
+            <div class="contact-method">
+              <span>Email</span>
+              <a href="mailto:europeancraftsman5@gmail.com">europeancraftsman5@gmail.com</a>
+            </div>
+          </div>
+
+          <form class="quote-form" action="https://formsubmit.co/europeancraftsman5@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New quote request — European Craftsman" />
+            <div class="form-row">
+              <label>
+                Your name
+                <input type="text" name="name" autocomplete="name" required />
+              </label>
+              <label>
+                Email address
+                <input type="email" name="email" autocomplete="email" required />
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                Phone number <span class="optional">(optional)</span>
+                <input type="tel" name="phone" autocomplete="tel" />
+              </label>
+              <label>
+                What do you need help with?
+                <select name="project_type" required>
+                  <option value="" selected disabled>Select a service</option>
+                  <option>General repair</option>
+                  <option>Home improvement</option>
+                  <option>Interior or exterior work</option>
+                  <option>Other project</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              Tell me about your project
+              <textarea name="project_details" rows="5" required></textarea>
+            </label>
+            <button class="button button-primary form-submit" type="submit">Send Quote Request</button>
+            <p class="form-note">Your message is sent securely over HTTPS through FormSubmit so it can be delivered by email. Please don’t include sensitive information.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <a class="brand brand-footer" href="index.html">
+          <span class="brand-mark">EC</span>
+          <span>European <strong>Craftsman</strong></span>
+        </a>
+        <div class="footer-contact">
+          <a href="tel:+17329958517">732-995-8517</a>
+          <a href="mailto:europeancraftsman5@gmail.com">europeancraftsman5@gmail.com</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="year"></span> European Craftsman</span>
+        <a href="index.html">Back to home</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
